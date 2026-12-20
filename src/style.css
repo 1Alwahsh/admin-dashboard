@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #4880ff;
+  --color-page: #f5f6fa;
+  --color-page-dark: #1b2431;
+  --color-card-dark: #273142;
+  --color-line-dark: #313d4f;
+}
